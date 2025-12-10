@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+#admintask::-webkit-scrollbar {
+  display: none;
+}
